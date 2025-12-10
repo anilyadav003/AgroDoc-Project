@@ -1,0 +1,21 @@
+# Node.js dependencies
+frontend/node_modules/
+
+# Build files
+frontend/dist/
+frontend/.vite/
+
+# Python cache
+backend/__pycache__/
+backend/*.pyc
+
+# Virtual environments
+backend/venv/
+
+# Temporary files
+*.log
+*.tmp
+*.DS_Store
+
+# Environment files
+.env
